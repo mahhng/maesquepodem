@@ -1,0 +1,28 @@
+kind = "web"
+previewPath = "/"
+title = "Mães Que Podem!"
+description = "A warm, welcoming landing page for Mães Que Podem!, a São Paulo initiative that provides safe childcare support so mothers can participate in public courses and cultural learning spaces."
+version = "1.0.0"
+id = "artifacts/maes-que-podem"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 25233
+
+[services.development]
+run = "pnpm --filter @workspace/maes-que-podem run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/maes-que-podem", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/maes-que-podem/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "25233"
+BASE_PATH = "/"

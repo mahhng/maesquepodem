@@ -1,0 +1,20 @@
+Hierarquia:
+1. Título: '[MÃES QUE PODEM!]' - maior elemento, fonte Montserrat, cor [#445128]
+2. Subtítulo: '[O projeto propõe a criação de um serviço de monitoria infantil em
+cursos públicos e espaços de formação cultural, garantindo que
+mães, especialmente em situação de vulnerabilidade, possam
+participar das atividades sem precisar se ausentar por falta de com
+quem deixar seus filhos. A proposta nasce da observação da alta
+evasão de mulheres em cursos gratuitos devido à sobrecarga do
+cuidado materno. O projeto será desenvolvido em parceria com
+instituições públicas e centros culturais da cidade de São Paulo,
+oferecendo um espaço seguro e acolhedor onde crianças possam
+permanecer sob acompanhamento de monitores capacitados
+enquanto suas mães estudam. A iniciativa busca promover igualdade
+de acesso, permanência e formação para mulheres, fortalecendo a
+presença feminina nos espaços culturais e educativos e contribuindo para a construção de uma sociedade mais justa e inclusiva.]' - menor, cor [#FD8A09]
+3. Imagem: [Uma cena realista e acolhedora em um centro cultural público de São Paulo, mostrando uma mãe participando de uma atividade de formação enquanto seu filho pequeno está em um espaço de monitoria infantil seguro e bem estruturado. No ambiente infantil, crianças de diferentes idades brincam, desenham e interagem com monitores capacitados, enquanto ao fundo outras mães participam de uma aula ou oficina cultural. A imagem deve transmitir inclusão, acolhimento, segurança, autonomia e oportunidade. Mostrar mulheres de diferentes aparências e origens, reforçando a diversidade e a importância da presença feminina nos espaços de educação e cultura. O espaço deve parecer público, acessível e contemporâneo, com livros, brinquedos educativos, materiais de arte e elementos culturais. A composição deve transmitir a ideia de que a maternidade não impede a mulher de estudar, se qualificar e participar da vida cultural. Fotografia documental, naturalista, humana e inspiradora, iluminação suave, expressões espontâneas, sem aparência artificial ou publicitária.] em destaque
+4. Botão: '[Fale Conosco]' - médio, arredondado, cor [#9A031E]
+5. Rodapé: [@maesquepodem] em texto pequeno
+
+Fundo: [#FEFAE0]
